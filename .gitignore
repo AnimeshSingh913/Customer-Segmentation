@@ -1,0 +1,10 @@
+# Dataset directory (must not be committed)
+data/
+
+# Python / Jupyter temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+.vscode/
+.idea/
